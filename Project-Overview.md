@@ -1,6 +1,8 @@
 # Overview
 The goal of this project is to develop a detection system capable of capturing images of and identifying wildlife. The motivation is twofold: I recently witnessed a black fox (fairly rare) in my driveway but wasn't able to capture an image of it before it fled in order to identify it manually (until later), and additionally would like to potentially track when each of my dogs have been let outside for bathroom breaks as one needs to be let out more frequently. I plan to get some experience using AI analytics to aid in the identification, as well as bluetooth for the communications. Considering this is an individual project, will focus first on object detection, then object identification, and finally communication as time permits.
 
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-tiba6275/assets/143976644/114258f0-77e8-4039-84cf-ffd64a76d04d)
+
 # Target Build System
 Buildroot
 
