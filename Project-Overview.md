@@ -5,7 +5,7 @@ The goal of this project is to develop a detection system capable of capturing i
 Buildroot
 
 # Hardware Platform
-The primary hardware for this project will be a Raspberry Pi Zero W, chosen for its size, sufficient processing power for image recognition tasks, onboard bluetooth, a camera that's relatively easy to integrate, and buildroot hardware support. The Raspberry Pi Camera Module will be used for capturing images or videos. The Bluetooth module will facilitate wireless communication, which I will connect to via cell phone. The hardware will all be sourced myself.
+The primary hardware for this project will be a Raspberry Pi Zero W, chosen for its size, sufficient processing power for image recognition tasks, onboard bluetooth, a camera that's relatively easy to integrate, and buildroot hardware support. The Raspberry Pi Camera Module will be used for capturing images or videos. The Bluetooth module will facilitate wireless communication, which I will connect to via cell phone, or data will be uploaded via the onboard wifi module and accessed indirectly. The hardware will all be sourced myself.
 
 # Open Source Projects Used
 OpenCV  
