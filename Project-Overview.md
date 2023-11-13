@@ -19,14 +19,14 @@ MQTT (Tentative)
 - file IO
 
 # New Content
-- Aspects of computer vision (OpenCV)
-- IoT Communication (MQTT)
+- Aspects of computer vision (OpenCV) 
+- IoT Communication (MQTT) 
 
 # Shared Material
-May reference earlier projects related to motion detection and/or camera usage on rpi, including:
-https://github.com/KhyatiSatta/final-project-KhyatiSatta/wiki/Project-Overview
-https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Project-Overview
-https://github.com/cu-ecen-aeld/final-project-IMNG7/wiki/Project-Overview
+May reference earlier projects related to motion detection and/or camera usage on rpi, including: 
+https://github.com/KhyatiSatta/final-project-KhyatiSatta/wiki/Project-Overview 
+https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Project-Overview 
+https://github.com/cu-ecen-aeld/final-project-IMNG7/wiki/Project-Overview 
 
 # Source Code Organization
 Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-tiba6275/](https://github.com/cu-ecen-aeld/final-project-tiba6275/)
