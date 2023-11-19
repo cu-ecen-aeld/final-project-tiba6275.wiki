@@ -36,4 +36,4 @@ Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-pr
 Application code will be hosted in in a repository at [https://github.com/tiba6275/ecen5713-final-project/](https://github.com/tiba6275/ecen5713-final-project/)
 
 # Schedule Page
-[https://github.com/cu-ecen-aeld/final-project-tiba6275/wiki/Schedule](https://github.com/cu-ecen-aeld/final-project-tiba6275/wiki/Schedule)
+[https://github.com/users/tiba6275/projects/2/views/1](https://github.com/users/tiba6275/projects/2/views/1)
