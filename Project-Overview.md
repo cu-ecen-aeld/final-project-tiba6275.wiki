@@ -26,7 +26,7 @@ CMake
 - Media network communication (GStreamer) 
 
 # Shared Material
-Planned reference material was not used.
+[This](https://lists.buildroot.org/pipermail/buildroot/2023-March/666012.html) got me through the biggest hurdle I encountered throughout this project.  
 
 # Source Code Organization
 Buildroot Repository hosted at [https://github.com/cu-ecen-aeld/final-project-tiba6275/](https://github.com/cu-ecen-aeld/final-project-tiba6275/)
