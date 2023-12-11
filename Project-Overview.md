@@ -7,33 +7,31 @@ The goal of this project is to develop a detection system capable of capturing i
 Buildroot
 
 # Hardware Platform
-The primary hardware for this project will be a Raspberry Pi Zero W, chosen for its size, sufficient processing power for image recognition tasks, onboard bluetooth, a camera that's relatively easy to integrate, and buildroot hardware support. The Raspberry Pi Camera Module will be used for capturing images or videos. The Bluetooth module will facilitate wireless communication, which I will connect to via cell phone, or data will be uploaded via the onboard wifi module and accessed indirectly. The hardware will all be sourced myself.
+The primary hardware for this project was a Raspberry Pi Zero 2 W, chosen for its size, sufficient processing power for image recognition tasks, onboard wifi, a camera that's relatively easy to integrate, and buildroot hardware support. An imx219 Camera Module was be used for capturing images or videos. Data was be uploaded via the onboard wifi module to my Ubuntu machine. The hardware was all be sourced myself.
 
 # Open Source Projects Used
 OpenCV  
-MQTT (Tentative)  
+GStreamer  
+CMake  
 
 # Previously Discussed Content
 - Components of aesdsocket,
-- locking,
-- sleeping, 
-- timers, and 
+- modules,
+- scripts, 
+- threads, and 
 - file IO
 
 # New Content
 - Aspects of computer vision (OpenCV) 
-- IoT Communication (MQTT) 
+- Media network communication (GStreamer) 
 
 # Shared Material
-May reference earlier projects related to motion detection and/or camera usage on rpi, including: 
-https://github.com/KhyatiSatta/final-project-KhyatiSatta/wiki/Project-Overview  
-https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Project-Overview  
-https://github.com/cu-ecen-aeld/final-project-IMNG7/wiki/Project-Overview  
+Planned reference material was not used.
 
 # Source Code Organization
-Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-tiba6275/](https://github.com/cu-ecen-aeld/final-project-tiba6275/)
+Buildroot Repository hosted at [https://github.com/cu-ecen-aeld/final-project-tiba6275/](https://github.com/cu-ecen-aeld/final-project-tiba6275/)
 
-Application code will be hosted in in a repository at [https://github.com/tiba6275/ecen5713-final-project/](https://github.com/tiba6275/ecen5713-final-project/)
+Application code hosted in in a repository at [https://github.com/tiba6275/ecen5713-final-project/](https://github.com/tiba6275/ecen5713-final-project/)
 
 # Schedule Page
 [https://github.com/users/tiba6275/projects/2/views/1](https://github.com/users/tiba6275/projects/2/views/1)
