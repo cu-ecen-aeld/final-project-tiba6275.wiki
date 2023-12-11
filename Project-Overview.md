@@ -1,25 +1,25 @@
 # Overview
-The goal of this project is to develop a detection system capable of capturing images of and identifying wildlife. The motivation is twofold: I recently witnessed a black fox (fairly rare) in my driveway but wasn't able to capture an image of it before it fled in order to identify it manually (until later), and additionally would like to potentially track when each of my dogs have been let outside for bathroom breaks as one needs to be let out more frequently. I plan to get some experience using AI analytics to aid in the identification, as well as bluetooth for the communications. Considering this is an individual project, will focus first on object detection, then object identification, and finally communication as time permits.
+The goal of this project is to develop a detection system capable of capturing images of and identifying wildlife. The motivation is twofold: I recently witnessed a black fox (fairly rare) in my driveway but wasn't able to capture an image of it before it fled in order to identify it manually (until later), and additionally would like to potentially track when each of my dogs have been let outside for bathroom breaks as one needs to be let out more frequently. I plan to get some experience using AI analytics to aid in the identification, as well as bluetooth for the communications. Considering this is an individual project, will focus first on object detection, then object identification, and finally communication as time permits.  
 
-![Block Diagram](https://github.com/cu-ecen-aeld/final-project-tiba6275/assets/143976644/114258f0-77e8-4039-84cf-ffd64a76d04d)
+![Updated Block Diagram](https://github.com/cu-ecen-aeld/final-project-tiba6275/assets/143976644/6e88b538-c239-45f9-9088-d014c10d38d1)  
 
-# Target Build System
-Buildroot
+# Target Build System  
+Buildroot  
 
-# Hardware Platform
-The primary hardware for this project was a Raspberry Pi Zero 2 W, chosen for its size, sufficient processing power for image recognition tasks, onboard wifi, a camera that's relatively easy to integrate, and buildroot hardware support. An imx219 Camera Module was be used for capturing images or videos. Data was be uploaded via the onboard wifi module to my Ubuntu machine. The hardware was all be sourced myself.
+# Hardware Platform  
+The primary hardware for this project was a Raspberry Pi Zero 2 W, chosen for its size, sufficient processing power for image recognition tasks, onboard wifi, a camera that's relatively easy to integrate, and buildroot hardware support. An imx219 Camera Module was be used for capturing images or videos. Data was be uploaded via the onboard wifi module to my Ubuntu machine. The hardware was all be sourced myself.  
 
-# Open Source Projects Used
+# Open Source Projects Used  
 OpenCV  
 GStreamer  
 CMake  
 
 # Previously Discussed Content
 - Components of aesdsocket,
-- modules,
-- scripts, 
-- threads, and 
-- file IO
+- modules,  
+- scripts,  
+- threads, and  
+- file IO  
 
 # New Content
 - Aspects of computer vision (OpenCV) 
