@@ -3,7 +3,7 @@
 This page provide's an overview of Tim's contribution to the AESD Final Project Wildlife Detection/Identification
 
 # Video Outline
-See <TODO: insert link to video>
+See [Video Here](https://drive.google.com/file/d/1dWWuOb9hjwDe3lyV5xRzS7zj_FPd6wqK/view?usp=sharing)
 
 The video demonstrates:
 * Setup of rpi w/ camera
