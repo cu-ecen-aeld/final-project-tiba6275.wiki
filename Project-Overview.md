@@ -37,4 +37,7 @@ Application code hosted in in a repository at [https://github.com/tiba6275/ecen5
 [https://github.com/users/tiba6275/projects/2/views/1](https://github.com/users/tiba6275/projects/2/views/1)  
 
 # Future Work  
-I'm satisfied with where I ended up as I assumed I probably wouldn't make it to the AI portion of my original plan, but I would love to get to that eventually. 
+I'm satisfied with where I ended up as I assumed I probably wouldn't make it to the AI portion of my original plan, but I would love to get to that eventually.  
+
+# Student Video Demo
+[https://github.com/cu-ecen-aeld/final-project-tiba6275/wiki/Tim's-Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-tiba6275/wiki/Tim's-Final-Project-Video)
